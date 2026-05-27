@@ -44,9 +44,6 @@ Plot No 284/2679, NH16, near Union Bank, Patrapada, Bhubaneswar, Odisha 751019
 - 💰 Bulk Order Discounts
 - 💧 Waterproofing Solutions
 
-## 🌐 Live Website
-[Jyotshna Paints Website](https://[your-username].github.io/jyotshnapaints/)
-
 ## 📊 Stats
 - ⭐ 17+ Years Experience
 - ⭐ 5000+ Happy Customers
